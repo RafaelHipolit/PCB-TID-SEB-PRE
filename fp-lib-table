@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "AD829ARZ") (type "KiCad") (uri "${KIPRJMOD}/lib/AD829ARZ") (options "") (descr ""))
 	(lib (name "coaxial-jack-smb-h") (type "KiCad") (uri "${KIPRJMOD}/lib/73100-0103") (options "") (descr "coaxial-jack-smb-h"))
+	(lib (name "logos") (type "KiCad") (uri "${KIPRJMOD}/lib/logos") (options "") (descr ""))
 )

@@ -14,4 +14,7 @@ _autosave-*
 /fp-info-cache
 
 # (Opcional) Gerbers e exportações de fabricação se preferir gerar sob demanda
-# /gerber/
+/gerber/
+
+
+.history/
