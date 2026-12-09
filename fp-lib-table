@@ -3,4 +3,5 @@
 	(lib (name "AD829ARZ") (type "KiCad") (uri "${KIPRJMOD}/lib/AD829ARZ") (options "") (descr ""))
 	(lib (name "coaxial-jack-smb-h") (type "KiCad") (uri "${KIPRJMOD}/lib/73100-0103") (options "") (descr "coaxial-jack-smb-h"))
 	(lib (name "logos") (type "KiCad") (uri "${KIPRJMOD}/lib/logos") (options "") (descr ""))
+	(lib (name "1730133") (type "KiCad") (uri "${KIPRJMOD}/lib/1730133") (options "") (descr "MKDSP_1,5/_3-5,08"))
 )
